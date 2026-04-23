@@ -1,0 +1,21 @@
+{
+  "name": "a-scavenger-in-pyrrhia",
+  "version": "0.1.0",
+  "description": "A browser-based survival and village-building game set in Pyrrhia.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 5173",
+    "start": "python3 -m http.server 5173"
+  },
+  "keywords": [
+    "phaser",
+    "game",
+    "survival",
+    "browser-game",
+    "pyrrhia"
+  ],
+  "dependencies": {
+    "phaser": "^3.90.0"
+  }
+}
